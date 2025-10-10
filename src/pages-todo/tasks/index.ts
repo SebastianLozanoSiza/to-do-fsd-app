@@ -1,1 +1,1 @@
-export { default as TasksPage } from "./ui/page";
+export { default as TasksPage } from "./ui/Page";
